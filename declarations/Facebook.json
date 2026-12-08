@@ -4,10 +4,10 @@
     "Terms of Service": {
       "combine": [
         {
-          "fetch": "https://mbasic.facebook.com/legal/terms/plain_text_terms/"
+          "fetch": "https://mbasic.facebook.com/legal/terms/plain_text_terms/?locale=en_GB"
         },
         {
-          "fetch": "https://mbasic.facebook.com/legal/eu-ai-terms"
+          "fetch": "https://mbasic.facebook.com/legal/eu-ai-terms?locale=en_GB"
         }
       ],
       "select": [
@@ -22,7 +22,8 @@
           "removeQueryParams": [
             "h",
             "_nc_gid",
-            "oh"
+            "oh",
+            "locale2"
           ]
         }
       ],
@@ -36,13 +37,14 @@
             "_nc_gid",
             "oh",
             "h",
-            "oe"
+            "oe",
+            "locale2"
           ]
         }
       ],
       "combine": [
         {
-          "fetch": "https://mbasic.facebook.com/privacy/policy/printable/",
+          "fetch": "https://mbasic.facebook.com/privacy/policy/printable/?locale=en_GB",
           "select": [
             "#root"
           ],
@@ -54,7 +56,7 @@
           ]
         },
         {
-          "fetch": "https://mbasic.facebook.com/privacy/genai",
+          "fetch": "https://mbasic.facebook.com/privacy/genai?locale=en_GB",
           "select": [
             "[role=\"main\"]"
           ],
@@ -65,7 +67,7 @@
           ]
         },
         {
-          "fetch": "https://transparency.meta.com/policies/other-policies/meta-ai-verification-terms",
+          "fetch": "https://transparency.meta.com/policies/other-policies/meta-ai-verification-terms?locale=en_GB",
           "select": [
             "main"
           ],
@@ -93,7 +95,7 @@
           ]
         },
         {
-          "fetch": "https://www.facebook.com/legal/meta-AI-disclosures",
+          "fetch": "https://www.facebook.com/legal/meta-AI-disclosures?locale=en_GB",
           "select": [
             {
               "startBefore": "[role=\"main\"]",
@@ -132,91 +134,91 @@
       "executeClientScripts": true,
       "combine": [
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/violence-incitement/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/violence-incitement/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/dangerous-individuals-organizations/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/dangerous-individuals-organizations/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/coordinating-harm-publicizing-crime/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/coordinating-harm-publicizing-crime/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/regulated-goods/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/regulated-goods/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/prohibited-commercial-practices/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/prohibited-commercial-practices/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/suicide-self-injury/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/suicide-self-injury/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/child-sexual-exploitation-abuse-nudity/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/child-sexual-exploitation-abuse-nudity/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/sexual-exploitation-adults/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/sexual-exploitation-adults/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/bullying-harassment/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/bullying-harassment/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/human-exploitation/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/human-exploitation/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/privacy-violations-image-privacy-rights/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/privacy-violations-image-privacy-rights/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/hate-speech/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/hate-speech/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/violent-graphic-content/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/violent-graphic-content/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/adult-nudity-sexual-activity/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/adult-nudity-sexual-activity/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/sexual-solicitation/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/sexual-solicitation/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/account-integrity/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/account-integrity/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/authentic-identity-representation/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/authentic-identity-representation/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/spam/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/spam/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/cybersecurity/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/cybersecurity/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/inauthentic-behavior/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/inauthentic-behavior/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/misinformation/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/misinformation/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/memorialization/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/memorialization/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/intellectual-property/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/intellectual-property/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/meta-intellectual-property/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/meta-intellectual-property/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/additional-protection-minors/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/additional-protection-minors/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/locally-illegal-products-services/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/locally-illegal-products-services/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/community-standards/user-requests/"
+          "fetch": "https://transparency.meta.com/policies/community-standards/user-requests/?locale=en_GB"
         },
         {
-          "fetch": "https://www.facebook.com/help/1257205004624246/",
+          "fetch": "https://www.facebook.com/help/1257205004624246/?locale=en_GB",
           "select": [
             "[role=\"main\"]"
           ],
@@ -242,7 +244,7 @@
           ]
         },
         {
-          "fetch": "https://www.facebook.com/policies_center/pages_groups_events",
+          "fetch": "https://www.facebook.com/policies_center/pages_groups_events?locale=en_GB",
           "select": [
             "._9n_g",
             "#intro",
@@ -270,7 +272,7 @@
         }
       ],
       "executeClientScripts": true,
-      "fetch": "https://www.facebook.com/policies/live"
+      "fetch": "https://www.facebook.com/policies/live?locale=en_GB"
     },
     "Human Rights Policy": {
       "fetch": "https://humanrights.fb.com/policy/",
@@ -309,139 +311,139 @@
       "executeClientScripts": true,
       "combine": [
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/child-sexual-exploitation-abuse-nudity/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/child-sexual-exploitation-abuse-nudity/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/dangerous-orgs-individuals/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/dangerous-orgs-individuals/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/coordinating-harm-and-promoting-crime/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/coordinating-harm-and-promoting-crime/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/discriminatory-practices/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/discriminatory-practices/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/hateful-conduct/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/hateful-conduct/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/human-exploitation/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/human-exploitation/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/locally-illegal-products-services/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/locally-illegal-products-services/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/misinformation/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/misinformation/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/vaccine-discouragement/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/vaccine-discouragement/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/deceptive-content/prohibited-commercial-practices/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/deceptive-content/prohibited-commercial-practices/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/commercial-exploitation-of-crises-and-controversial-events/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/commercial-exploitation-of-crises-and-controversial-events/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating-ads/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating-ads/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/hazardous-goods-materials/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/hazardous-goods-materials/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/historical-artifacts/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/historical-artifacts/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/bodily-parts-and-fluid/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/bodily-parts-and-fluid/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/live-endangered-nonendangered-animals/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/live-endangered-nonendangered-animals/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/tobacco-related-products/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/tobacco-related-products/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/weapons-ammunitions-explosives/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/weapons-ammunitions-explosives/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drug-alcohol-addiction-treatment/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drug-alcohol-addiction-treatment/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/prohibited-documents-and-financial-services/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/prohibited-documents-and-financial-services/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-exploitation/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-exploitation/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/bullying-harassment/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/bullying-harassment/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/violent-graphic-content/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/violent-graphic-content/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/third-party-infringement/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/third-party-infringement/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/Using-Meta-Intellectual-Property-Licenses/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/intellectual-property-infringement/Using-Meta-Intellectual-Property-Licenses/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/account-integrity/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/account-integrity/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/inauthentic-behavior/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/inauthentic-behavior/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/Cybersecurity/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/Cybersecurity/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/spam/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/spam/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/user-requests/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/business-assets/user-requests/?locale=en_GB"
         },
         {
-          "fetch": "https://transparency.meta.com/policies/ad-standards/community-standards/"
+          "fetch": "https://transparency.meta.com/policies/ad-standards/community-standards/?locale=en_GB"
         },
         {
-          "fetch": "https://www.facebook.com/business/help/975570072950669?id=434838534925385",
+          "fetch": "https://www.facebook.com/business/help/975570072950669?locale=en_GB",
           "select": [
             "#redesign-headers",
             "#faq-page"
@@ -464,7 +466,7 @@
           ]
         },
         {
-          "fetch": "https://www.facebook.com/business/help/399587795372584",
+          "fetch": "https://www.facebook.com/business/help/399587795372584?locale=en_GB",
           "select": [
             "#redesign-headers",
             "#faq-page"
