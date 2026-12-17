@@ -15,7 +15,10 @@
       ],
       "combine": [
         {
-          "fetch": "https://www.tiktok.com/legal/page/eea/privacy-policy/en?region=IE"
+          "fetch": "https://www.tiktok.com/legal/page/global/privacy-policy-eea-archive/en?region=IE"
+        },
+        {
+          "fetch": "https://www.tiktok.com/legal/page/row/privacy-policy/en?region=IE"
         },
         {
           "fetch": "https://www.tiktok.com/legal/page/global/privacy-policy-for-younger-users/en?region=IE"
