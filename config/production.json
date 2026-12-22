@@ -73,5 +73,23 @@
         "username": "admin@opentermsarchive.org"
       }
     }
+  },
+  "@opentermsarchive/dataset-publisher": {
+    "collectionApi": {
+      "url": "http://127.0.0.1:3000/collection-api/v1"
+    },
+    "versionsRepositoryURL": "https://github.com/OpenTermsArchive/user-rights-versions",
+    "logger": {
+      "timestampPrefix": false,
+      "sendMailOnError": {
+        "to": "admin@anthelia.tech",
+        "from": "admin@anthelia.tech"
+      },
+      "smtp": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "username": "b217ea001@smtp-brevo.com"
+      }
+    }
   }
 }
